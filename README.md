@@ -2,11 +2,9 @@
 
 # 🎨 Seismic Art
 
-**34 original pieces for [@SeismicSystems](https://github.com/SeismicSystems) · [@SeismicSys](https://x.com/SeismicSys) on X**
+**33 original pieces for [@SeismicSystems](https://github.com/SeismicSystems) · [@SeismicSys](https://x.com/SeismicSys) on X**
 
-[![Artworks](https://img.shields.io/badge/artworks-34-8b5cf6?style=flat-square)](#gallery)
-[![Proof videos](https://img.shields.io/badge/proof_videos-34-06b6d4?style=flat-square)](#gallery)
-[![Artist](https://img.shields.io/badge/artist-wilfried--25-f59e0b?style=flat-square)](https://github.com/wilfried-25)
+**33 artworks · 33 proof videos · artist [wilfried-25](https://github.com/wilfried-25)**
 
 Every piece below is paired with its proof video — click any artwork to watch it.
 
@@ -25,10 +23,10 @@ Every piece below is paired with its proof video — click any artwork to watch 
 
 ### New Faces & Far Places
 
-| **Moonlight Talk** | **Antler Scout** |
+| **Moonlight Talk** |
 |---|---|
-| [![Moonlight Talk](thumbs/s3-09.jpg)](art/s3/s3-09.mp4) | [![Antler Scout](thumbs/s3-08.jpg)](art/s3/s3-08.mp4) |
-| [▶ proof video](art/s3/s3-09.mp4) | [▶ proof video](art/s3/s3-08.mp4) |
+| [![Moonlight Talk](thumbs/s3-09.jpg)](art/s3/s3-09.mp4) |
+| [▶ proof video](art/s3/s3-09.mp4) |
 
 | **Forest Spirit** | **Shielded Light** |
 |---|---|
